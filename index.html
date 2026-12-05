@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="umesh.king — a gaming hub for game highlights, updates and community news.">
+  <title>umesh.king | umesh.king | Your Gaming Hub</title>
+  <style>
+    :root { --bg:#0b1020; --panel:#151d35; --muted:#aab5d1; --accent:#7c5cff; --cyan:#22d3ee; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:system-ui,Arial,sans-serif; background:var(--bg); color:#f7f8ff; }
+    header { position:sticky; top:0; z-index:5; background:#0b1020ee; backdrop-filter:blur(12px); border-bottom:1px solid #ffffff18; }
+    .nav { max-width:1100px; margin:auto; padding:16px 20px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .logo { font-weight:900; font-size:1.35rem; letter-spacing:.5px; }
+    .logo span { color:var(--cyan); }
+    nav { display:flex; gap:18px; flex-wrap:wrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:.95rem; }
+    nav a:hover { color:white; }
+    .hero { max-width:1100px; margin:auto; padding:76px 20px 58px; }
+    .tag { display:inline-block; color:var(--cyan); background:#22d3ee18; border:1px solid #22d3ee55; border-radius:99px; padding:7px 12px; font-size:.82rem; }
+    h1 { font-size:clamp(2.5rem,8vw,5rem); line-height:1.02; margin:20px 0 14px; }
+    h1 span { color:var(--cyan); }
+    .hero p { color:var(--muted); max-width:600px; line-height:1.7; font-size:1.05rem; }
+    .button { display:inline-block; margin-top:18px; padding:12px 18px; background:var(--accent); color:white; border-radius:12px; text-decoration:none; font-weight:700; }
+    section { max-width:1100px; margin:auto; padding:35px 20px 55px; }
+    .section-title { font-size:1.8rem; margin:0 0 8px; }
+    .section-note { color:var(--muted); margin:0 0 22px; }
+    .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+    .card { background:linear-gradient(145deg,#1a2544,#121a30); border:1px solid #ffffff18; padding:22px; border-radius:18px; min-height:175px; }
+    .emoji { font-size:2rem; }
+    .card h3 { margin:12px 0 7px; }
+    .card p { color:var(--muted); line-height:1.55; margin:0; }
+    .banner { background:linear-gradient(110deg,#352276,#123c59); border-radius:20px; padding:28px; border:1px solid #ffffff20; }
+    .banner p { color:#e0e8ff; line-height:1.6; }
+    footer { border-top:1px solid #ffffff18; text-align:center; padding:25px 20px; color:var(--muted); font-size:.9rem; }
+    @media (max-width:700px) { .nav { align-items:flex-start; flex-direction:column; } nav { gap:13px; } .grid { grid-template-columns:1fr; } .hero { padding-top:55px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo">UMESH<span>.KING</span> 🎮</div>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#games">Games</a><a href="#updates">Updates</a><a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <span class="tag">YOUR GAMING WORLD STARTS HERE</span>
+      <h1>PLAY. LEVEL UP.<br><span>REPEAT.</span></h1>
+      <p>Welcome to umesh.king — a place for gaming highlights, favourite games and the latest updates. Explore the site and make it your own!</p>
+      <a class="button" href="#games">Explore Games ↓</a>
+    </div>
+
+    <section id="games">
+      <h2 class="section-title">Featured Games</h2>
+      <p class="section-note">Add your favourite games and write your own descriptions here.</p>
+      <div class="grid">
+        <article class="card"><div class="emoji">🔥</div><h3>Battle Royale</h3><p>Showcase your favourite battle-royale games, tips and memorable moments.</p></article>
+        <article class="card"><div class="emoji">⚔️</div><h3>Action Games</h3><p>Discover action-packed adventures and share what makes them exciting.</p></article>
+        <article class="card"><div class="emoji">🏎️</div><h3>Racing Games</h3><p>Feature racing games, tracks and your best racing highlights.</p></article>
+      </div>
+    </section>
+
+    <section id="updates">
+      <div class="banner">
+        <h2 class="section-title">Gaming Updates</h2>
+        <p>This is your updates area. You can add new game announcements, event dates, tournament news or your own gaming articles whenever you want.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About umesh.king</h2>
+      <p class="section-note">umesh.king is a fan-made gaming website. It is an independent project and is not affiliated with any game publisher.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> umesh.king · Made for gamers</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
